@@ -1,0 +1,189 @@
+[
+  {
+    "experiment": 0,
+    "change": "baseline",
+    "score": 25.539,
+    "field_errors": {
+      "Employee #": 134,
+      "Date": 134,
+      "Time In 1": 126,
+      "Time Out 1": 126,
+      "Time In 2": 122,
+      "Time Out 2": 122,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 134
+    },
+    "kept": true
+  },
+  {
+    "experiment": 1,
+    "score_before": 99.4196,
+    "score_after": 99.4196,
+    "kept": true,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 1,
+      "Time Out 1": 1,
+      "Time In 2": 2,
+      "Time Out 2": 1,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 2
+    }
+  },
+  {
+    "experiment": 2,
+    "score_before": 99.5025,
+    "score_after": 99.5025,
+    "kept": true,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 1,
+      "Time Out 1": 1,
+      "Time In 2": 1,
+      "Time Out 2": 1,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 2
+    }
+  },
+  {
+    "experiment": 3,
+    "score_before": 99.6683,
+    "score_after": 99.6683,
+    "kept": true,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 1,
+      "Time Out 1": 1,
+      "Time In 2": 1,
+      "Time Out 2": 0,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 1
+    }
+  },
+  {
+    "experiment": 4,
+    "score_before": 99.9171,
+    "score_after": 99.9171,
+    "kept": true,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 0,
+      "Time Out 1": 0,
+      "Time In 2": 0,
+      "Time Out 2": 0,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 1
+    }
+  },
+  {
+    "experiment": 5,
+    "score_before": 99.9171,
+    "score_after": 99.4196,
+    "kept": false,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 1,
+      "Time Out 1": 1,
+      "Time In 2": 1,
+      "Time Out 2": 1,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 3
+    }
+  },
+  {
+    "experiment": 6,
+    "score_before": 99.9171,
+    "score_after": 99.6683,
+    "kept": false,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 0,
+      "Time Out 1": 0,
+      "Time In 2": 0,
+      "Time Out 2": 0,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 4
+    }
+  },
+  {
+    "experiment": 7,
+    "score_before": 99.9171,
+    "score_after": 99.9171,
+    "kept": true,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 0,
+      "Time Out 1": 0,
+      "Time In 2": 0,
+      "Time Out 2": 0,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 1
+    }
+  },
+  {
+    "experiment": 8,
+    "score_before": 99.9171,
+    "score_after": 99.3367,
+    "kept": false,
+    "field_errors": {
+      "Employee #": 1,
+      "Date": 1,
+      "Time In 1": 1,
+      "Time Out 1": 1,
+      "Time In 2": 1,
+      "Time Out 2": 1,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 2
+    }
+  },
+  {
+    "experiment": 9,
+    "score_before": 100.0,
+    "score_after": 100.0,
+    "kept": true,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 0,
+      "Time Out 1": 0,
+      "Time In 2": 0,
+      "Time Out 2": 0,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 0
+    }
+  },
+  {
+    "experiment": 10,
+    "score_before": 100.0,
+    "score_after": 100.0,
+    "kept": true,
+    "field_errors": {
+      "Employee #": 0,
+      "Date": 0,
+      "Time In 1": 0,
+      "Time Out 1": 0,
+      "Time In 2": 0,
+      "Time Out 2": 0,
+      "Time In 3": 0,
+      "Time Out 3": 0,
+      "Hours Total": 0
+    }
+  }
+]

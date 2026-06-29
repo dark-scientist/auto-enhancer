@@ -1,0 +1,25 @@
+[
+  {
+    "timestamp": "2026-03-20T08:06:19.270410+00:00",
+    "score": 99.9171,
+    "total_rows": 210,
+    "per_pdf": [
+      {
+        "pdf": "VVSD00051-00185 Moreno Timesheets.pdf",
+        "rows_extracted": 210,
+        "score": 99.9171
+      }
+    ],
+    "errors": [
+      {
+        "pdf": "Andy Solis 4.18.22-9.3.23 Timecard Report - QUEST 000287-000359.pdf",
+        "error": "Unterminated string starting at: line 2214 column 5 (char 46857)"
+      },
+      {
+        "pdf": "Time_F1.pdf",
+        "error": "400 Request contains an invalid argument."
+      }
+    ],
+    "prompt_snapshot": "You are an expert data extraction system. Your task is to extract employee timecard information from a timesheet page. The document may contain TWO DIFFERENT TEMPLATES but the output format must always be the same.\n\nOUTPUT FORMAT:\nReturn ONLY a valid JSON array, no other text, no markdown, no backticks. Each element represents one date row with exactly these fields:\nPage, Employee #, Date, Time In 1, Time Out 1, Time In 2, Time Out 2, Time In 3, Time Out 3, Hours Total\n\nIf a value is missing ret\u2026"
+  }
+]
